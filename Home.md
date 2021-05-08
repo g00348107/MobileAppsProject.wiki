@@ -11,10 +11,14 @@ This then brings you to this page where you will be able to view a list of movie
 Then to choose your favourite character, click on the Batman image on the Home Page.
 ![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ClickOnBatmanForCharacters.png)
 
+This will show a list of characters to choose from.
+
 To then view a list of your favourite Series, click on the Avengers image on the Home Page.
 https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ClickAvengersForSeries.png
 
 This will show you the following list of Series to choose from.
+![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ChooseStarWars.png)
+As you can see, I chose Star Wars.
 
 
 
