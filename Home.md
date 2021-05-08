@@ -12,5 +12,9 @@ Then to choose your favourite character, click on the Batman image on the Home P
 ![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ClickOnBatmanForCharacters.png)
 
 To then view a list of your favourite Series, click on the Avengers image on the Home Page.
+https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ClickAvengersForSeries.png
+
+This will show you the following list of Series to choose from.
+
 
 
