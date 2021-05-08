@@ -22,5 +22,8 @@ This will show you the following list of Series to choose from.
 ![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ChooseStarWars.png)
 As you can see, I chose Star Wars.
 
+The buttons at the bottom will become enabled if the user chooses a character from their corresponding series.
+![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/IfCorrectComboButtonsWillEnable.png)
+
 
 
