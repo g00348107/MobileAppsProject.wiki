@@ -2,3 +2,9 @@ Welcome to the MobileAppsProject wiki!
 Here I will be advising the User on how to navigate through my app.
 
 On the home screen, you will see a Star Wars image, to view all lists of movies click on this image.
+
+![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/Project%20Home%20Page.png)
+
+This then brings you to this page where you will be able to view a list of movies.
+
+
