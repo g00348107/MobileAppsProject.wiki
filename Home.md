@@ -6,5 +6,8 @@ On the home screen, you will see a Star Wars image, to view all lists of movies 
 ![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/Project%20Home%20Page.png)
 
 This then brings you to this page where you will be able to view a list of movies.
+![](https://github.com/g00348107/MobileAppsProject/blob/main/src/images/ClickOnFirstToViewMovies.png)
+
+Then to choose your favourite character, click on the Batman image.
 
 
